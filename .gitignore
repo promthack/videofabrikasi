@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+ciktilar/
+*.mp4
+*.png
+!README*.png
+hata.txt
+selftest_result.json
+raw_plan.txt
