@@ -55,6 +55,16 @@ is used.
 Run `Video Fabrikasi.cmd` (Windows) or `python VideoFabrikasi.py`.
 Durations: 60 s / 2 / 5 / 10 min. Outputs land in `ciktilar/`.
 
+### Development
+
+`plan.py`'s pure functions are covered by tests that need no API key:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+
 ## License
 
 MIT
